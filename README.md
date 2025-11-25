@@ -1,4 +1,7 @@
-# RecipeBook🍴
+# Barista Notebook <img width="80" height="80" alt="Lovepik_com-380504568-coffee-cappuccino-illustration-coffee-cup-coffee-cup-gourmet-coffee-drink" src="https://github.com/user-attachments/assets/d3ae1253-3c6f-4201-a25c-ad2161b53e34" align="center" vspace="0" /><img width="100" height="97" alt="image" src="https://github.com/user-attachments/assets/303b1435-8ed9-453d-8a05-5e44f069c888" align="center" vspace="0"/><img width="123" height="169" alt="image" src="https://github.com/user-attachments/assets/8686fb19-38ff-4a06-aa0b-c481267deb11" align="center" vspace="0"  />
+
+
+
 
 **RecipeBook** is a beginner-level CRUD project that serves as a recipe book, developed using the MERN stack. It features a simple user interface for creating recipes, viewing all recipes, and saving recipes from other users. The project incorporates authentication using JSON Web Tokens (JWTs) for secure access.
 
